@@ -4,11 +4,18 @@ module agtb_4bit (
     output wire agtb
 );
 
+// Create 4-bit a > b circuit using 2-bit a > b circuits and 2-bit a = b circuits
+//
+// Example using decimal numbers for clarity (radix does not matter for the algorithm)
+//
+// Two existing circuits perform the following:
 // a: 99  b: 99  a = b?
 // a: 99  b: 99  a > b?
+//
+// We need to create the following:
 // a: 9999  b: 9999  a > b?
-//    ^^       ^^    a_high > b_high? => a > b!
-//    ^^**     ^^**  a_high = b_high AND a_low > b_low? => a > b
+//    ^^       ^^    a_high > b_high? => a > b! (compare the upper two digits)
+//    ^^**     ^^**  a_high = b_high AND a_low > b_low? => a > b (if upper two are eqal, compare the lower two)
 //    
 // Therefore:
 // a_high > b_high OR (a_high = b_high AND a_low > b_low)
