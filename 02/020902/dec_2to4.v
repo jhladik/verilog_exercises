@@ -1,7 +1,7 @@
 module dec_2to4 (
-    input en,
-    input [1:0] a,
-    output [3:0] bcode
+    input wire en,
+    input wire [1:0] a,
+    output wire [3:0] bcode
 );
 
 // Truth table

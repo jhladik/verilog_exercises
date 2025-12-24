@@ -1,7 +1,7 @@
 module aeqb_1bit (
-    input a,
-    input b,
-    output aeqb
+    input wire a,
+    input wire b,
+    output wire aeqb
 );
 
 // Truth table

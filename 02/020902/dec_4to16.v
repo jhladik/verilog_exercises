@@ -1,7 +1,7 @@
 module dec_4to16 (
-    input en,
-    input [3:0] a,
-    output [15:0] bcode
+    input wire en,
+    input wire [3:0] a,
+    output wire [15:0] bcode
 );
 
 dec_2to4 dec_2to4_0 (

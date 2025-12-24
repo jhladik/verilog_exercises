@@ -1,7 +1,7 @@
 module agtb_2bit (
-    input [1:0] a,
-    input [1:0] b,
-    output agtb
+    input wire [1:0] a,
+    input wire [1:0] b,
+    output wire agtb
 );
 
 // truth table

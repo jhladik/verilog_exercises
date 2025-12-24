@@ -1,7 +1,7 @@
 module agtb_4bit (
-    input [3:0] a,
-    input [3:0] b,
-    output agtb
+    input wire [3:0] a,
+    input wire [3:0] b,
+    output wire agtb
 );
 
 // a: 99  b: 99  a = b?

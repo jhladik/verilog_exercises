@@ -1,7 +1,7 @@
 module aeqb_2bit (
-    input [1:0] a,
-    input [1:0] b,
-    output aeqb
+    input wire [1:0] a,
+    input wire [1:0] b,
+    output wire aeqb
 );
 
 wire e0, e1;
